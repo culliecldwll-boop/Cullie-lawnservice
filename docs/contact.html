@@ -6,13 +6,6 @@
     <meta name="description" content="Prepare a lawn care quote request for Cullie Lawn Service in Spartanburg, SC.">
     <title>Contact Us - Cullie Lawn Service</title>
     <link rel="stylesheet" href="styles.css">
-    <script>
-        function checkQuoteRequest(event) {
-            event.preventDefault();
-            document.getElementById('formStatus').textContent =
-                'The required details are complete, but this website is not connected to a message service. Nothing was sent.';
-        }
-    </script>
 </head>
 <body>
 <header role="banner">
@@ -35,9 +28,10 @@
   <h2>Request a Quote</h2>
 
   <p>Tell us which service you are interested in and share a little about your lawn in Spartanburg, SC.</p>
-  <p class="form-note">This form is not connected to message delivery. Submitting it will not contact Cullie Lawn Service; use contact details shared directly by the business to send your request.</p>
+  <p class="form-note">Submitting sends your quote request through Formspree to Cullie Lawn Service. You can also call <a href="tel:+18644104676">(864) 410-4676</a> or email <a href="mailto:culliecldwll@gmail.com">culliecldwll@gmail.com</a>.</p>
 
-  <form id="contactForm" onsubmit="checkQuoteRequest(event)">
+  <form id="contactForm" action="https://formspree.io/f/xdegvpbv" method="POST">
+    <input type="hidden" name="_subject" value="New quote request from Cullie Lawn Service website">
     <div>
       <label for="name">Name <span aria-label="required">*</span></label>
       <input id="name" name="name" type="text" autocomplete="name" placeholder="Your full name" required>
@@ -76,8 +70,7 @@
       <textarea id="message" name="message" rows="6" placeholder="Describe your lawn and what you would like help with." required></textarea>
     </div>
 
-    <button type="submit">Check Request Details</button>
-    <p id="formStatus" class="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
+    <button type="submit">Send Quote Request</button>
   </form>
 </div>
 </main>
