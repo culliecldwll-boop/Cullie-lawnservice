@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Cullie Lawn Service</title>
+  <g fill="#4a9d2d">
+    <path d="M17 158C26 114 18 70 4 38c38 31 51 77 30 120z"/>
+    <path d="M55 158C60 94 82 43 130 13c-15 51-34 101-56 145z"/>
+    <path d="M80 158c31-43 62-69 99-81-21 39-50 67-82 81z"/>
+  </g>
+  <path d="M14 163h163" fill="none" stroke="#173c25" stroke-linecap="round" stroke-width="8"/>
+  <text x="202" y="91" fill="#173c25" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="800" letter-spacing="1">CULLIE</text>
+  <path d="M205 109h510" fill="none" stroke="#4a9d2d" stroke-width="5"/>
+  <text x="207" y="157" fill="#173c25" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" letter-spacing="8">LAWN SERVICE</text>
+</svg>
