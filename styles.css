@@ -279,7 +279,7 @@ label {
   margin-bottom: 5px;
 }
 
-input, textarea {
+input, textarea, select {
   width: 100%;
   padding: 10px;
   margin-top: 0;
@@ -292,13 +292,13 @@ input, textarea {
   transition: all 0.3s ease;
 }
 
-input:focus, textarea:focus {
+input:focus, textarea:focus, select:focus {
   outline: none;
   border-color: #d4af37;
   box-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
 }
 
-input.error, textarea.error {
+input.error, textarea.error, select.error {
   border-color: #d32f2f;
   background-color: rgba(211, 47, 47, 0.05);
 }
@@ -308,6 +308,17 @@ input.error, textarea.error {
   font-size: 12px;
   margin-top: -10px;
   margin-bottom: 10px;
+}
+
+.form-note {
+  padding: 12px 15px;
+  border-left: 3px solid #d4af37;
+  background-color: #f7f7f7;
+}
+
+.form-status {
+  color: #333;
+  font-weight: bold;
 }
 
 button {
