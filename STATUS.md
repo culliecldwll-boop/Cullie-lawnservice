@@ -11,6 +11,7 @@ Cullie Lawn Service's static website presents lawn care services, published pric
 - Updated customer-facing copy for consistent business naming and service-area messaging, and clarified where pricing units are not listed.
 - Improved the quote form's service details and native validation; it now clearly discloses that it cannot send submissions.
 - Replaced the placeholder gallery images with optimized lawn photos.
+- Replaced the header logo with a clean, grass-inspired wordmark.
 - Added the business phone and email to the quote page, with direct call and email links.
 - Clarified that Aeration & Overseeding is priced per lawn.
 - Connected the quote form to the supplied Formspree endpoint; delivery still needs a real submission test.
